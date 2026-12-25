@@ -52,3 +52,17 @@ else:
     result = False
     print('Поражение')
     #ИграОрелИлиРешка
+
+
+import random
+
+var = input('Введите "орел" или "решка": ')
+var = 1 if var == 'орел' else 0
+
+cast = random.randint(0, 1)
+
+if var == cast:
+    print('Победа')
+else:
+    print('Поражение')
+    #Упрощенно
